@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Alaine Studio | Reservar Cita</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>ALAINE STUDIO</h1>
+<p>Reserva tu cita online</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Agendar cita</h2>
+
+<input id="nombre" placeholder="Nombre">
+<select id="servicio">
+<option>Corte</option>
+<option>Barba</option>
+<option>Corte + Barba</option>
+</select>
+
+<input id="fecha" type="date">
+<input id="hora" type="time">
+
+<button onclick="agendar()">Reservar</button>
+</div>
+
+<div class="card">
+<h2>Citas</h2>
+<ul id="lista"></ul>
+</div>
+
+</div>
+
+<footer>
+Sistema digital de citas
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
